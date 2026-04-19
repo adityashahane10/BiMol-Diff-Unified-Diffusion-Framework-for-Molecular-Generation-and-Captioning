@@ -1,1 +1,1 @@
-# BiMol-Diff-Unified-Diffusion-Framework-for-Molecular-Generation-and-Captioning
+# BiMol-Diff: A Unified Diffusion Framework for Molecular Generation and Captioning
